@@ -463,7 +463,7 @@ function homeStatic(lang) {
   <h1 class="display">${tr("Qual filósofo")} ${tr("pensa como")} <em class="it accent">${tr("você?")}</em></h1>
   <p class="lede">${tr("Responda afirmações sobre verdade, liberdade, moral e poder. Leve um retrato do seu jeito de pensar: seu arquétipo, o pensador mais parecido com você entre {0}, onde você puxa para dois lados e os 11 temas desenhados na sua mandala.", total)}</p>
   <div class="cta-row"><a class="btn accent" href="${app}#/teste">${tr("Começar o teste")}</a> <a class="btn ghost" href="${app}#/metodo">${tr("Como funciona")}</a></div>
-  <ul class="facts"><li>${tr("<b>3</b> níveis: {0} afirmações", LEVELS.map(l => l.n).join(", "))}</li><li>${tr("<b>11</b> temas")}</li><li>${tr("<b>462</b> arquétipos")}</li><li>${tr("<b>{0}</b> pensadores", total)}</li><li>${tr("Sem cadastro")}</li></ul>
+  <ul class="facts"><li>${tr("<b>3</b> níveis: {0} afirmações", LEVELS.map(l => l.n).join(", "))}</li><li>${tr("<b>11</b> temas")}</li><li>${tr("<b>440</b> arquétipos")}</li><li>${tr("<b>{0}</b> pensadores", total)}</li><li>${tr("Sem cadastro")}</li></ul>
   <ul>${LEVELS.map(l => `<li><a href="${app}#/teste/${l.id}">${esc(tr(l.name))}</a>: ${tr("<b>{0}</b> afirmações · ≈ {1} min", l.n, l.minutes)}</li>`).join("")}</ul>
 </div></section>
 <section class="wrap section">
