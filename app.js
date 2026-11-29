@@ -270,7 +270,7 @@ function renderHome(){
         <a class="btn accent" href="#/teste" ${resume?"":'data-fresh="1"'}>${resume?L`Continuar de onde parei · ${done}/${saved.answers.length}`:L`Começar o teste`} ${icon.arrow}</a>
         ${resume?`<a class="btn ghost" href="#/teste" data-fresh="1">${L`Recomeçar`}</a>`:`<a class="btn ghost" href="#/metodo">${L`Como funciona`}</a>`}
       </div>
-      <div class="facts"><span>${L`<b>3</b> níveis: ${E.LEVELS.map(l=>l.n).join(", ")} afirmações`}</span><span>${L`<b>11</b> temas`}</span><span>${L`<b>462</b> arquétipos`}</span><span>${L`<b>${PH.length+BR.length}</b> pensadores`}</span><span>${L`Sem cadastro`}</span></div>
+      <div class="facts"><span>${L`<b>3</b> níveis: ${E.LEVELS.map(l=>l.n).join(", ")} afirmações`}</span><span>${L`<b>11</b> temas`}</span><span>${L`<b>440</b> arquétipos`}</span><span>${L`<b>${PH.length+BR.length}</b> pensadores`}</span><span>${L`Sem cadastro`}</span></div>
     </div>
     <div class="hero-art">
       <div class="duo hero-duo">
